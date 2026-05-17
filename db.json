@@ -1,0 +1,17 @@
+{
+  "students": [
+    {
+      "name": "sad",
+      "email": "fas",
+      "course": "avgderfthy",
+      "id": "q_Fozf74LXA"
+    },
+    {
+      "name": "wafsa",
+      "email": "wfagws",
+      "course": "ga",
+      "id": "6_e5mp3uGbE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

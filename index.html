@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Manager</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Student Manager</h1>
+
+  
+  <div class="card">
+    <h2>Add / Update Student</h2>
+
+    <input type="hidden" id="studentId">
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="email" id="email" placeholder="Enter Email">
+    <input type="text" id="course" placeholder="Enter Course">
+
+    <button id="addBtn">Add Student</button>
+    <button id="updateBtn" style="display:none;">Update Student</button>
+  </div>
+
+  
+  <div class="card">
+    <h2>Student List</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Course</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="studentTable"></tbody>
+    </table>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
